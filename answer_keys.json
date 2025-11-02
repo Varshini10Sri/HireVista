@@ -1,0 +1,157 @@
+{
+  "software_engineering": {
+    "1": {
+      "question": "What is the difference between compilation and interpretation?",
+      "answer_keywords": [
+        "compilation", "machine code", "executable", "translation", "source code",
+        "interpretation", "line by line", "execution", "runtime", "interpreter"
+      ],
+      "essential_keywords": ["compilation", "interpretation", "machine code", "executable"],
+      "category": "General Programming",
+      "difficulty": "Medium"
+    },
+    "2": {
+      "question": "Explain the concept of polymorphism.",
+      "answer_keywords": [
+        "polymorphism", "objects", "different classes", "common superclass",
+        "method overriding", "inheritance", "runtime", "dynamic binding"
+      ],
+      "essential_keywords": ["polymorphism", "objects", "classes", "method overriding"],
+      "category": "General Programming",
+      "difficulty": "Medium"
+    },
+    "3": {
+      "question": "Define encapsulation and give an example.",
+      "answer_keywords": [
+        "encapsulation", "data", "methods", "class", "private", "public",
+        "restricting access", "data hiding", "bundling", "example"
+      ],
+      "essential_keywords": ["encapsulation", "data", "methods", "private", "public"],
+      "category": "General Programming",
+      "difficulty": "Hard"
+    },
+    "4": {
+      "question": "What is an abstract class, and how is it different from an interface?",
+      "answer_keywords": [
+        "abstract class", "cannot be instantiated", "abstract methods", "concrete methods",
+        "interface", "method signatures", "implementations", "inheritance"
+      ],
+      "essential_keywords": ["abstract class", "interface", "instantiated", "methods"],
+      "category": "General Programming",
+      "difficulty": "Medium"
+    },
+    "5": {
+      "question": "Describe the principles of Object-Oriented Programming (OOP).",
+      "answer_keywords": [
+        "OOP", "principles", "encapsulation", "inheritance", "polymorphism",
+        "abstraction", "organized", "maintainable", "code"
+      ],
+      "essential_keywords": ["OOP", "encapsulation", "inheritance", "polymorphism", "abstraction"],
+      "category": "General Programming",
+      "difficulty": "Medium"
+    },
+    "6": {
+      "question": "What is the purpose of a constructor?",
+      "answer_keywords": [
+        "constructor", "initializes", "object properties", "instantiation",
+        "well-defined state", "object creation", "setup"
+      ],
+      "essential_keywords": ["constructor", "initializes", "object", "properties"],
+      "category": "General Programming",
+      "difficulty": "Medium"
+    },
+    "7": {
+      "question": "Explain the difference between stack and heap memory.",
+      "answer_keywords": [
+        "stack memory", "local variables", "function calls", "LIFO",
+        "heap memory", "dynamic allocation", "garbage collection", "manual management"
+      ],
+      "essential_keywords": ["stack", "heap", "memory", "variables", "allocation"],
+      "category": "General Programming",
+      "difficulty": "Medium"
+    },
+    "8": {
+      "question": "What is a design pattern, and can you name a few?",
+      "answer_keywords": [
+        "design patterns", "solutions", "common problems", "Singleton",
+        "Factory", "Observer", "MVC", "architectural", "reusable"
+      ],
+      "essential_keywords": ["design patterns", "Singleton", "Factory", "Observer", "MVC"],
+      "category": "General Programming",
+      "difficulty": "Medium"
+    },
+    "9": {
+      "question": "Define the term 'DRY' in software development.",
+      "answer_keywords": [
+        "DRY", "Don't Repeat Yourself", "avoiding", "code duplication",
+        "reusing", "existing code", "maintainability", "efficiency"
+      ],
+      "essential_keywords": ["DRY", "Don't Repeat Yourself", "duplication", "reusing"],
+      "category": "General Programming",
+      "difficulty": "Medium"
+    },
+    "10": {
+      "question": "What is the SOLID principle?",
+      "answer_keywords": [
+        "SOLID", "principles", "Single Responsibility", "Open/Closed",
+        "Liskov Substitution", "Interface Segregation", "Dependency Inversion",
+        "OOP", "design"
+      ],
+      "essential_keywords": ["SOLID", "Single Responsibility", "Open/Closed", "Liskov", "Interface", "Dependency"],
+      "category": "General Programming",
+      "difficulty": "Hard"
+    }
+  },
+  "data_science": {
+    "1": {
+      "question": "What is Data Science?",
+      "answer_keywords": [
+        "data science", "multidisciplinary", "data", "statistics", "algorithms",
+        "machine learning", "extract insights", "analysis", "patterns"
+      ],
+      "essential_keywords": ["data science", "statistics", "machine learning", "insights"],
+      "category": "Data Science",
+      "difficulty": "Easy"
+    },
+    "2": {
+      "question": "What is the difference between supervised and unsupervised learning?",
+      "answer_keywords": [
+        "supervised learning", "labeled data", "unsupervised learning", "unlabeled data",
+        "training", "target variable", "clustering", "classification"
+      ],
+      "essential_keywords": ["supervised", "unsupervised", "labeled", "unlabeled"],
+      "category": "Data Science",
+      "difficulty": "Easy"
+    },
+    "3": {
+      "question": "What is a dataset?",
+      "answer_keywords": [
+        "dataset", "collection", "data", "rows", "columns", "structured",
+        "information", "records", "observations"
+      ],
+      "essential_keywords": ["dataset", "collection", "data", "rows", "columns"],
+      "category": "Data Science",
+      "difficulty": "Easy"
+    },
+    "4": {
+      "question": "What is a variable in statistics?",
+      "answer_keywords": [
+        "variable", "characteristic", "number", "quantity", "measured",
+        "counted", "statistics", "data point", "attribute"
+      ],
+      "essential_keywords": ["variable", "characteristic", "measured", "statistics"],
+      "category": "Data Science",
+      "difficulty": "Easy"
+    },
+    "5": {
+      "question": "What does NaN mean in a dataset?",
+      "answer_keywords": [
+        "NaN", "Not a Number", "missing", "undefined", "values",
+        "null", "empty", "data quality", "handling"
+      ],
+      "essential_keywords": ["NaN", "Not a Number", "missing", "undefined"],
+      "category": "Data Science",
+      "difficulty": "Easy"
+    }
+  }
+}

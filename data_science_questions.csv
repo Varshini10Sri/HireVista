@@ -1,0 +1,157 @@
+Question,Answer,Difficulty
+What is Data Science?,"Data Science is a multidisciplinary field that uses data, statistics, algorithms, and machine learning to extract insights.",Easy
+What is the difference between supervised and unsupervised learning?,"Supervised learning uses labeled data, unsupervised learning uses unlabeled data.",Easy
+What is a dataset?,"A dataset is a collection of data, often in rows and columns.",Easy
+What is a variable in statistics?,"A variable is any characteristic, number, or quantity that can be measured or counted.",Easy
+What does NaN mean in a dataset?,"NaN means 'Not a Number', representing missing or undefined values.",Easy
+How does a Random Forest work?,It's an ensemble of decision trees trained on random subsets. It combines predictions via majority vote (classification) or averaging (regression).,Easy
+What is the ROC curve and AUC?,ROC plots TPR vs FPR at various thresholds. AUC quantifies the model’s ability to rank positive instances higher than negative ones.,Easy
+How you can define Machine Learning?,Machine Learning is a branch of AI where systems learn patterns from data to make predictions or decisions without being explicitly programmed.,Easy
+What do you understand Labelled training dataset?,"A dataset where each input has a corresponding correct output (label), used in supervised learning.",Easy
+What are 2 most common supervised ML tasks you have performed so far?,Classification (categorizing items) and Regression (predicting continuous values).,Easy
+Can you please give 1 example of hyperparameter tuning wrt some classification algorithm?,Example: Tuning the max_depth parameter in a Decision Tree to balance bias and variance.,Easy
+What do you understand by Gradient Descent?,An optimization algorithm that adjusts parameters to minimize a loss function by moving in the opposite direction of the gradient.,Easy
+How will you explain Gradient Descent to a kid?,Imagine rolling down a hill step-by-step until you reach the lowest point.,Easy
+Can you please explain diff between regression & classification?,Regression predicts continuous values; classification predicts discrete labels.,Easy
+Explain a clustering algorithm of your choice.,"K-Means: Assign points to the nearest centroid, then update centroids until stable.",Easy
+"If I give you 2 columns of any dataset, what will be the steps to check their relationship?","Check correlation, scatter plots, statistical tests, and possibly mutual information.",Easy
+How do you define a model in ML?,A mathematical representation that maps inputs to outputs based on learned parameters.,Easy
+What is meaning of bootstrap sampling?,Sampling with replacement from the dataset to create multiple samples for training models.,Easy
+What do you understand by underfitting & overfitting of model with example?,"Underfitting: model too simple, e.g., linear model for non-linear data. Overfitting: model too complex, e.g., memorizing training data noise.",Easy
+Give example of lazy learner and eager learner algorithms.,Lazy: KNN; Eager: Decision Tree.,Easy
+What do you understand by holdout method?,Splitting dataset into training and testing sets without overlap.,Easy
+What is difference between Euclidean distance and Manhattan distance?,Euclidean: straight-line distance; Manhattan: grid-like path distance.,Easy
+What is difference between correlation and covariance?,Correlation is scaled measure of relationship; covariance is unscaled.,Easy
+In case of numerical data what is naïve Bayes classification equation you will use?,"For numerical features, Naïve Bayes uses the Gaussian Naïve Bayes formula:
+P(xi|y) = (1 / sqrt(2πσ²)) * exp(-(xi - μ)² / (2σ²)), where μ and σ² are the mean and variance of the feature xi for class y.",Easy
+Give me a scenario where I will be able to use a boosting classifier and regressor?,"Boosting Classifier: Predicting customer churn based on demographics and usage patterns.
+Boosting Regressor: Predicting house prices using multiple property features.",Easy
+In case of Bayesian classifier what exactly it tries to learn. Define its learning procedure.,"It tries to learn the posterior probability P(y|X) using Bayes' theorem. Learning involves estimating likelihood P(X|y), prior P(y), and evidence P(X).",Easy
+Give me a situation where I will be able to use SVM instead of Logistic regression.,"When the dataset is not linearly separable and you need to use kernels (e.g., RBF) to map it to higher dimensions.",Easy
+What do you understand by rbf kernel in SVM?,"RBF (Radial Basis Function) kernel measures similarity between two points as exp(-γ||x - x'||²), allowing SVM to handle non-linear boundaries.",Easy
+Give me 2 scenarios where AI can be used to increase revenue of travel industry.,"1. Personalized travel recommendations using ML models.
+2. Dynamic pricing optimization based on demand prediction.",Easy
+What do you understand by leaf node in decision tree?,A leaf node is the terminal node in a decision tree that represents the final class label or regression value.,Easy
+What is information gain & Entropy in decision tree?,Entropy measures impurity in the data: Entropy = -Σpᵢlog₂(pᵢ). Information gain is the reduction in entropy after splitting a dataset on a feature.,Easy
+Give disadvantages of using Decision tree,"1. Prone to overfitting.
+2. Sensitive to noisy data.
+3. Can be biased toward features with more categories.",Easy
+List some of the features of random forest.,"1. Handles large datasets.
+2. Reduces overfitting via bagging.
+3. Works for classification & regression.
+4. Handles missing values.",Easy
+What is supervised learning?,A type of ML where the model is trained on labeled data.,Easy
+What is unsupervised learning?,A type of ML where the model finds patterns in unlabeled data.,Easy
+What is overfitting?,"When a model learns the training data too well, including noise, and performs poorly on unseen data.",Easy
+What is underfitting?,When a model is too simple to capture the underlying patterns in data.,Easy
+What is a confusion matrix?,A table that summarizes the performance of a classification model.,Easy
+What is F1-score?,The harmonic mean of precision and recall.,Easy
+What is a decision tree?,A flowchart-like structure used for decision making and prediction.,Easy
+What is Naïve Bayes?,A probabilistic classifier based on Bayes' theorem with strong independence assumptions.,Easy
+What is k-means clustering?,An unsupervised learning algorithm that groups data into k clusters.,Easy
+Explain the bias-variance tradeoff.,Bias-variance tradeoff is balancing between underfitting (high bias) and overfitting (high variance).,Medium
+What is regularization in machine learning?,Regularization is a technique to prevent overfitting by adding a penalty to large coefficients.,Medium
+Explain precision and recall.,"Precision measures correct positives out of predicted positives, recall measures correct positives out of actual positives.",Medium
+What is PCA?,Principal Component Analysis is a dimensionality reduction technique that transforms features into uncorrelated components.,Medium
+What is cross-validation?,A method to split data into training and testing multiple times to validate model performance.,Medium
+How do you select important features in a dataset?,"Techniques include Recursive Feature Elimination (RFE), Lasso regression, tree-based methods, or mutual information.",Medium
+What is regularization and why is it useful?,It adds a penalty for large coefficients in regression to prevent overfitting. Common types: L1 (Lasso) and L2 (Ridge).,Medium
+How would you validate a machine learning model?,"Using k-fold cross-validation, stratified sampling, or a hold-out test set to measure generalization.",Medium
+Explain A/B testing and how to interpret results.,A/B testing compares two versions; hypothesis testing and p-values help decide if the difference is statistically significant.,Medium
+What is the difference between bagging and boosting?,"Bagging trains models independently and combines outputs to reduce variance. Boosting trains sequentially, correcting errors to reduce bias.",Medium
+What kind of Machine learning algorithm would you use to walk robot in various unknown area?,"Reinforcement Learning, since the robot needs to learn by interacting with the environment and receiving feedback.",Medium
+What kind of ML algo you can use to segment your user into multiple groups?,Clustering algorithms like K-Means or DBSCAN.,Medium
+What type of learning algo relies on similarity measure to make a prediction?,Instance-based learning algorithms such as K-Nearest Neighbors (KNN).,Medium
+What is an online learning system?,"A learning system that updates its model incrementally as new data arrives, without retraining from scratch.",Medium
+What is out of core learning?,Training models on data too large to fit into memory by processing it in small batches from disk.,Medium
+Can you name couple of ML challenges that you have faced?,"Class imbalance, noisy data, overfitting, high dimensionality, and missing values.",Medium
+What is out of bag evaluation?,A method in Random Forests to estimate performance using the samples not included in each bootstrap sample.,Medium
+What do you understand by hard & soft voting classifier?,Hard voting: majority class wins. Soft voting: average predicted probabilities and choose highest.,Medium
+Suppose I have trained 5 diff models with same training dataset & all achieved 95% precision. Is there any chance you can combine them to get better result?,"Yes, using ensemble methods like stacking or weighted averaging might improve performance if models make different errors.",Medium
+"How you can explain ML, DL, NLP, Computer vision & reinforcement learning with example?",ML: Predicting house prices; DL: Image recognition; NLP: Sentiment analysis; CV: Face detection; RL: Game-playing agents.,Medium
+How you can explain semi-supervised ML in your own way with example?,Training on a small amount of labeled data plus a large amount of unlabeled data. Example: Classifying emails with few labeled spam messages.,Medium
+What is difference between abstraction & generalization?,Abstraction: Hiding details to focus on core concepts; Generalization: Applying learned patterns to unseen data.,Medium
+What are the steps you followed in your last project to prepare the dataset?,"Data cleaning, handling missing values, encoding categorical features, scaling, and feature selection.",Medium
+In your last project what steps were involved in model selection procedure?,"Comparing multiple algorithms, cross-validation, hyperparameter tuning, and selecting the best based on performance metrics.",Medium
+Can you please explain 5 strategies to handle missing values?,"Remove rows, impute with mean/median/mode, predictive imputation, use “unknown” category, or leave missing if algorithm supports it.",Medium
+What kind of issues you have faced wrt raw data?,"Missing values, duplicates, inconsistent formats, outliers, imbalanced classes.",Medium
+What is your strategy to handle categorical dataset?,"Use encoding (One-hot, Label, Target encoding) based on algorithm and cardinality.",Medium
+What do you understand by k-fold validation?,"A technique that splits data into K subsets, trains on K-1 parts, tests on the remaining, and repeats K times.",Medium
+What is diff between cross validation and bootstrapping?,Cross-validation splits data into folds for training/testing; bootstrapping samples with replacement to estimate variability.,Medium
+What do you understand by silhouette coefficient?,A metric from -1 to 1 measuring how well a point fits within its assigned cluster.,Medium
+What is the advantage of using ROC Score?,Measures classification performance across thresholds; insensitive to class imbalance.,Medium
+Explain complete approach to evaluate your regression model.,"Use metrics like R², MAE, RMSE, residual analysis, and cross-validation.",Medium
+What is diff between predictive modelling and descriptive modelling?,Predictive: forecasts future outcomes; Descriptive: summarizes historical data patterns.,Medium
+How you have derived a feature for model building in your last project?,"Created ratio features, aggregated time-based features, and extracted domain-specific attributes.",Medium
+Explain 5 different encoding techniques.,"One-hot, label, target, frequency, and binary encoding.",Medium
+How do you define some features are not important for ML model?,"Check feature importance scores, correlation, or use recursive feature elimination.",Medium
+"What do you understand by feature selection, transformation, engineering, and EDA?","Selection: choosing useful features; Transformation: modifying features (e.g., scaling); Engineering: creating new features; EDA: exploring and visualizing data.",Medium
+What kind of feature transformations you have done in your last project?,"Scaling, normalization, log transforms, polynomial features, and encoding.",Medium
+Have you taken any external feature from 3rd party data?,"Yes, integrated weather data to improve sales prediction model accuracy.",Medium
+"If your model is overfitted, what will you do next?","Reduce complexity, use regularization, increase data, or apply dropout (for neural networks).",Medium
+Explain bias-variance trade-off.,Balance between model complexity (variance) and accuracy (bias) to avoid over/underfitting.,Medium
+What steps would you take to improve accuracy of your model?,"Feature engineering, hyperparameter tuning, ensemble methods, adding data, and using advanced algorithms.",Medium
+Explain feature engineering in text categorization.,"Tokenization, stopword removal, n-gram creation, TF-IDF, and embeddings.",Medium
+Explain vectorization and hamming distance.,Vectorization: converting text to numeric form; Hamming distance: counts differing positions between two equal-length strings.,Medium
+Can you explain chain rule and its use?,"In calculus, it computes derivative of a composite function; used in backpropagation in neural networks.",Medium
+What are the sampling techniques you have used in your project?,"Random, stratified, cluster, and systematic sampling.",Medium
+Have you ever used Hypothesis testing in your project?,"Yes, to check statistical significance of A/B test results.",Medium
+In which case you will use Naïve Bayes and Decision Tree separately?,Naïve Bayes: text classification; Decision Tree: when interpretability is important.,Medium
+What is the adv & disadvantage of Naïve Bayes classifier?,"Adv: fast, works with small data; Disadv: assumes feature independence.",Medium
+Give scenario to use boosting classifier and regressor.,Classifier: fraud detection; Regressor: predicting house prices.,Medium
+How can you avoid overfitting in decision tree?,"1. Limit tree depth.
+2. Set minimum samples per split/leaf.
+3. Use pruning.
+4. Use ensemble methods.",Medium
+Explain polynomial regression in your own way.,"Polynomial regression fits data using a polynomial equation y = β₀ + β₁x + β₂x² + ... + βₙxⁿ, allowing it to capture non-linear patterns.",Medium
+Explain learning mechanism of linear regression.,It learns weights β by minimizing the cost function (MSE) using methods like Ordinary Least Squares or Gradient Descent.,Medium
+What is the cost function in logistic regression?,"Log Loss (Cross-Entropy): -[y log(p) + (1-y) log(1-p)], where p is predicted probability.",Medium
+What is the error function in linear regression?,Mean Squared Error (MSE): (1/n) Σ (yᵢ - ŷᵢ)².,Medium
+What is the use of implementing OLS technique wrt dataset?,"OLS estimates model parameters that minimize the sum of squared errors, giving the best linear unbiased estimates.",Medium
+Explain dendrogram in your own way.,A dendrogram is a tree-like diagram showing hierarchical clustering steps and cluster merges.,Medium
+How do you measure quality of clusters in DBSCAN?,"Using metrics like Silhouette Score, Davies–Bouldin Index, or cluster density.",Medium
+How do you evaluate DBSCAN algorithm?,"Evaluate with internal metrics (Silhouette Score), external metrics (ARI, NMI), and domain-specific validation.",Medium
+What do you understand by market basket analysis?,It finds associations between items bought together using techniques like Apriori or FP-Growth.,Medium
+What is cross-validation?,A technique for assessing model performance by splitting data into multiple train-test sets.,Medium
+What is precision?,The ratio of true positives to the sum of true and false positives.,Medium
+What is recall?,The ratio of true positives to the sum of true positives and false negatives.,Medium
+What is a ROC curve?,A graph showing the performance of a classification model at all classification thresholds.,Medium
+What is AUC?,"Area Under the ROC Curve, a measure of model performance.",Medium
+What is feature scaling?,The process of normalizing or standardizing features so they are on the same scale.,Medium
+What is PCA?,"Principal Component Analysis, a dimensionality reduction technique.",Medium
+Explain the curse of dimensionality.,"The curse of dimensionality refers to problems that arise when data has too many features, making it sparse and difficult to analyze.",Hard
+What is the difference between bagging and boosting?,"Bagging reduces variance by training models in parallel, boosting reduces bias by training sequentially with focus on errors.",Hard
+Explain LSTM networks.,Long Short-Term Memory networks are a type of recurrent neural network designed to remember long-term dependencies.,Hard
+What is a Markov Decision Process?,A mathematical framework for decision making where outcomes are partly random and partly under control of a decision maker.,Hard
+Explain Gradient Descent and its types.,"Gradient Descent is an optimization algorithm to minimize cost by updating parameters; types include batch, stochastic, and mini-batch.",Hard
+How do you handle multicollinearity in a dataset?,Use Variance Inflation Factor (VIF) to detect it and remove correlated features or use dimensionality reduction techniques like PCA.,Hard
+Explain the bias-variance tradeoff.,Bias is error from wrong assumptions; variance is sensitivity to training data. You need to balance underfitting (high bias) and overfitting (high variance).,Hard
+What is the curse of dimensionality?,"As dimensions increase, data becomes sparse, making models less effective. Use dimensionality reduction or feature selection to manage it.",Hard
+"Let’s suppose your ML algorithm is taking 5 min time to train, How will you bring down time to 5 second for training?","Use distributed computation, GPU acceleration, dimensionality reduction, or smaller sample size.",Hard
+What is difference between SVD and PCA?,SVD is a matrix factorization method; PCA uses SVD to reduce dimensionality by finding principal components.,Hard
+Explain centroid formation technique in K Means algorithm.,"1. Randomly initialize k centroids.
+2. Assign each point to nearest centroid.
+3. Recalculate centroids as mean of assigned points.
+4. Repeat until convergence.",Hard
+Explain the concept of GINI Impurity.,"GINI = 1 - Σ(pᵢ)², where pᵢ is the probability of class i in a node; measures how often a randomly chosen element would be misclassified.",Hard
+If you are using Ada-boost algorithm & if it is giving you underfitted result What is the hyperparameter tuning you will do?,"Increase number of estimators, adjust learning rate, use more complex base learners.",Hard
+Explain gradient boosting algorithm.,"Sequentially builds models, each correcting errors of the previous one, by fitting to the negative gradient of the loss function.",Hard
+Can we use PCA to reduce dimensionality of highly non-linear data.,"PCA works best for linear patterns; for non-linear data, use Kernel PCA or t-SNE.",Hard
+How do you evaluate performance of PCA.,By explained variance ratio and reconstruction error.,Hard
+What do you understand by curse of dimensionality explain with help of example,"As dimensions increase, data becomes sparse, distance metrics lose meaning, making ML harder. Example: nearest neighbor in 100D space.",Hard
+What is the difference between anomaly detection and novelty detection,Anomaly detection finds abnormal points in all data; novelty detection finds new/unseen patterns compared to training data.,Hard
+Explain gaussian mixture model.,GMM assumes data is generated from multiple Gaussian distributions; uses EM algorithm to estimate parameters.,Hard
+Give me list of 10 activation functions with explanation,"1. Sigmoid: maps to (0,1)
+2. Tanh: maps to (-1,1)
+3. ReLU: max(0,x)
+4. Leaky ReLU: small slope for x<0
+5. ELU: exponential for x<0
+6. Softmax: converts logits to probabilities
+7. Swish: x*sigmoid(x)
+8. GELU: smooth ReLU variant
+9. Maxout: max of inputs
+10. Linear: f(x)=x",Hard
+What is a random forest?,An ensemble method that uses multiple decision trees to improve performance.,Hard
+What is gradient boosting?,An ensemble technique that builds models sequentially to correct errors of previous models.,Hard
+What is a support vector machine?,A supervised learning algorithm that finds the hyperplane that best separates data into classes.,Hard
+What is reinforcement learning?,A type of ML where agents learn to make decisions by receiving rewards or penalties.,Hard

@@ -1,0 +1,748 @@
+{
+  "data_scientist": {
+    "1": {
+      "question": "What is machine learning and how does it differ from traditional programming?",
+      "answer_keywords": [
+        "machine learning", "algorithms", "data", "patterns", "predictions", "training",
+        "traditional programming", "explicit instructions", "rules", "automatic learning",
+        "statistical models", "supervised", "unsupervised", "reinforcement", "artificial intelligence",
+        "neural networks", "model training", "feature engineering", "data preprocessing"
+      ],
+      "essential_keywords": ["machine learning", "algorithms", "data", "patterns", "training"],
+      "category": "Machine Learning",
+      "difficulty": "Medium"
+    },
+    "2": {
+      "question": "Explain the difference between supervised and unsupervised learning with examples.",
+      "answer_keywords": [
+        "supervised learning", "labeled data", "target variable", "classification", "regression",
+        "unsupervised learning", "unlabeled data", "clustering", "dimensionality reduction",
+        "examples", "linear regression", "decision trees", "k-means", "PCA", "ground truth",
+        "training data", "prediction", "pattern discovery", "data mining"
+      ],
+      "essential_keywords": ["supervised", "unsupervised", "labeled", "unlabeled", "classification", "clustering"],
+      "category": "Machine Learning",
+      "difficulty": "Medium"
+    },
+    "3": {
+      "question": "What is overfitting and how can you prevent it?",
+      "answer_keywords": [
+        "overfitting", "model complexity", "training data", "test data", "generalization",
+        "prevent", "cross-validation", "regularization", "dropout", "early stopping",
+        "validation set", "bias-variance tradeoff", "model selection", "hyperparameter tuning",
+        "L1 regularization", "L2 regularization", "ensemble methods", "data augmentation"
+      ],
+      "essential_keywords": ["overfitting", "model complexity", "generalization", "cross-validation", "regularization"],
+      "category": "Machine Learning",
+      "difficulty": "Hard"
+    },
+    "4": {
+      "question": "Describe the bias-variance tradeoff in machine learning.",
+      "answer_keywords": [
+        "bias-variance tradeoff", "bias", "variance", "model complexity", "error",
+        "underfitting", "overfitting", "irreducible error", "bias error", "variance error",
+        "model selection", "generalization", "training error", "test error", "sweet spot",
+        "high bias", "high variance", "low bias", "low variance", "optimal complexity"
+      ],
+      "essential_keywords": ["bias-variance", "bias", "variance", "model complexity", "error"],
+      "category": "Machine Learning",
+      "difficulty": "Hard"
+    },
+    "5": {
+      "question": "What is cross-validation and why is it important?",
+      "answer_keywords": [
+        "cross-validation", "k-fold", "model evaluation", "generalization", "overfitting",
+        "training set", "validation set", "test set", "holdout", "stratified", "shuffle",
+        "model selection", "hyperparameter tuning", "performance estimation", "robust evaluation",
+        "data splitting", "resampling", "bootstrap", "leave-one-out", "time series"
+      ],
+      "essential_keywords": ["cross-validation", "k-fold", "model evaluation", "generalization"],
+      "category": "Machine Learning",
+      "difficulty": "Medium"
+    },
+    "6": {
+      "question": "Explain the concept of feature engineering and its importance.",
+      "answer_keywords": [
+        "feature engineering", "feature selection", "feature extraction", "data preprocessing",
+        "domain knowledge", "feature scaling", "normalization", "standardization", "encoding",
+        "categorical variables", "numerical variables", "feature importance", "correlation",
+        "dimensionality", "feature creation", "transformation", "scaling", "imputation"
+      ],
+      "essential_keywords": ["feature engineering", "feature selection", "data preprocessing", "domain knowledge"],
+      "category": "Machine Learning",
+      "difficulty": "Medium"
+    },
+    "7": {
+      "question": "What is the difference between classification and regression?",
+      "answer_keywords": [
+        "classification", "regression", "categorical", "continuous", "discrete", "target variable",
+        "binary classification", "multiclass", "linear regression", "logistic regression",
+        "decision trees", "random forest", "support vector machines", "neural networks",
+        "output type", "prediction task", "supervised learning", "algorithms"
+      ],
+      "essential_keywords": ["classification", "regression", "categorical", "continuous", "target variable"],
+      "category": "Machine Learning",
+      "difficulty": "Easy"
+    },
+    "8": {
+      "question": "Describe the ROC curve and AUC in model evaluation.",
+      "answer_keywords": [
+        "ROC curve", "AUC", "receiver operating characteristic", "true positive rate", "false positive rate",
+        "sensitivity", "specificity", "threshold", "model performance", "binary classification",
+        "area under curve", "perfect classifier", "random classifier", "model comparison",
+        "cutoff point", "trade-off", "precision", "recall", "F1 score"
+      ],
+      "essential_keywords": ["ROC curve", "AUC", "true positive rate", "false positive rate", "threshold"],
+      "category": "Machine Learning",
+      "difficulty": "Medium"
+    },
+    "9": {
+      "question": "What is gradient descent and how does it work?",
+      "answer_keywords": [
+        "gradient descent", "optimization", "loss function", "derivative", "learning rate",
+        "iterative", "convergence", "local minimum", "global minimum", "stochastic",
+        "batch gradient descent", "mini-batch", "momentum", "Adam optimizer", "backpropagation",
+        "neural networks", "parameter update", "cost function", "step size"
+      ],
+      "essential_keywords": ["gradient descent", "optimization", "loss function", "learning rate", "iterative"],
+      "category": "Machine Learning",
+      "difficulty": "Hard"
+    },
+    "10": {
+      "question": "Explain the concept of ensemble methods in machine learning.",
+      "answer_keywords": [
+        "ensemble methods", "bagging", "boosting", "random forest", "voting", "stacking",
+        "diversity", "weak learners", "strong learner", "bootstrap", "aggregation",
+        "AdaBoost", "Gradient Boosting", "XGBoost", "model combination", "prediction accuracy",
+        "overfitting reduction", "bias reduction", "variance reduction", "robustness"
+      ],
+      "essential_keywords": ["ensemble methods", "bagging", "boosting", "random forest", "voting"],
+      "category": "Machine Learning",
+      "difficulty": "Medium"
+    },
+    "11": {
+      "question": "What is statistical significance and how do you test it?",
+      "answer_keywords": [
+        "statistical significance", "p-value", "hypothesis testing", "null hypothesis", "alternative hypothesis",
+        "significance level", "alpha", "type I error", "type II error", "power", "confidence interval",
+        "t-test", "chi-square test", "ANOVA", "F-test", "z-test", "critical value",
+        "reject", "fail to reject", "effect size", "practical significance"
+      ],
+      "essential_keywords": ["statistical significance", "p-value", "hypothesis testing", "null hypothesis"],
+      "category": "Statistics",
+      "difficulty": "Hard"
+    },
+    "12": {
+      "question": "Describe the central limit theorem and its importance in statistics.",
+      "answer_keywords": [
+        "central limit theorem", "CLT", "normal distribution", "sample mean", "population mean",
+        "sample size", "standard deviation", "standard error", "sampling distribution",
+        "law of large numbers", "inference", "confidence intervals", "hypothesis testing",
+        "bell curve", "Gaussian", "asymptotic", "convergence", "independence"
+      ],
+      "essential_keywords": ["central limit theorem", "normal distribution", "sample mean", "population mean"],
+      "category": "Statistics",
+      "difficulty": "Hard"
+    },
+    "13": {
+      "question": "What is correlation and how is it different from causation?",
+      "answer_keywords": [
+        "correlation", "causation", "relationship", "linear correlation", "Pearson correlation",
+        "Spearman correlation", "correlation coefficient", "r-value", "strength", "direction",
+        "spurious correlation", "confounding variables", "causal inference", "experimental design",
+        "randomized controlled trial", "observational study", "correlation does not imply causation"
+      ],
+      "essential_keywords": ["correlation", "causation", "relationship", "correlation coefficient", "causal inference"],
+      "category": "Statistics",
+      "difficulty": "Medium"
+    },
+    "14": {
+      "question": "Explain the concept of confidence intervals in statistical inference.",
+      "answer_keywords": [
+        "confidence intervals", "confidence level", "margin of error", "point estimate", "interval estimate",
+        "95% confidence", "99% confidence", "standard error", "sample size", "population parameter",
+        "t-distribution", "normal distribution", "degrees of freedom", "critical value",
+        "interpretation", "precision", "accuracy", "uncertainty", "inference"
+      ],
+      "essential_keywords": ["confidence intervals", "confidence level", "margin of error", "point estimate"],
+      "category": "Statistics",
+      "difficulty": "Medium"
+    },
+    "15": {
+      "question": "What is data preprocessing and why is it crucial in data science?",
+      "answer_keywords": [
+        "data preprocessing", "data cleaning", "missing values", "outliers", "data quality",
+        "imputation", "scaling", "normalization", "standardization", "encoding", "transformation",
+        "feature engineering", "data validation", "data integration", "data wrangling",
+        "ETL", "extract", "transform", "load", "data pipeline", "garbage in garbage out"
+      ],
+      "essential_keywords": ["data preprocessing", "data cleaning", "missing values", "outliers", "data quality"],
+      "category": "Data Analysis",
+      "difficulty": "Medium"
+    }
+  },
+  "devops_engineer": {
+    "1": {
+      "question": "What is CI/CD and how does it improve software development?",
+      "answer_keywords": [
+        "CI/CD", "continuous integration", "continuous deployment", "automation", "pipeline",
+        "software development", "faster delivery", "quality", "testing", "build", "deploy",
+        "version control", "Git", "Jenkins", "GitLab CI", "GitHub Actions", "Azure DevOps",
+        "automated testing", "code quality", "deployment frequency", "lead time"
+      ],
+      "essential_keywords": ["CI/CD", "continuous integration", "continuous deployment", "automation", "pipeline"],
+      "category": "CI/CD",
+      "difficulty": "Medium"
+    },
+    "2": {
+      "question": "Explain the concept of Infrastructure as Code (IaC) and its benefits.",
+      "answer_keywords": [
+        "Infrastructure as Code", "IaC", "Terraform", "CloudFormation", "Ansible", "Pulumi",
+        "version control", "reproducibility", "consistency", "automation", "scalability",
+        "declarative", "imperative", "state management", "drift detection", "rollback",
+        "cloud resources", "provisioning", "configuration management", "immutable infrastructure"
+      ],
+      "essential_keywords": ["Infrastructure as Code", "IaC", "Terraform", "version control", "automation"],
+      "category": "Infrastructure",
+      "difficulty": "Medium"
+    },
+    "3": {
+      "question": "What is containerization and how does Docker work?",
+      "answer_keywords": [
+        "containerization", "Docker", "containers", "images", "virtualization", "lightweight",
+        "portable", "isolated", "resource efficient", "microservices", "orchestration",
+        "Kubernetes", "Dockerfile", "layers", "registry", "Docker Hub", "runtime",
+        "namespace", "cgroups", "Linux containers", "OCI", "container engine"
+      ],
+      "essential_keywords": ["containerization", "Docker", "containers", "images", "lightweight"],
+      "category": "Containers",
+      "difficulty": "Medium"
+    },
+    "4": {
+      "question": "Describe Kubernetes and its role in container orchestration.",
+      "answer_keywords": [
+        "Kubernetes", "K8s", "orchestration", "container management", "clusters", "nodes",
+        "pods", "services", "deployments", "replica sets", "scaling", "load balancing",
+        "service discovery", "config maps", "secrets", "volumes", "persistent storage",
+        "networking", "ingress", "Helm", "operators", "CRD", "API server"
+      ],
+      "essential_keywords": ["Kubernetes", "orchestration", "container management", "pods", "services"],
+      "category": "Orchestration",
+      "difficulty": "Hard"
+    },
+    "5": {
+      "question": "What is monitoring and observability in DevOps?",
+      "answer_keywords": [
+        "monitoring", "observability", "metrics", "logs", "traces", "alerting", "dashboards",
+        "Prometheus", "Grafana", "ELK stack", "Elasticsearch", "Logstash", "Kibana",
+        "APM", "application performance monitoring", "infrastructure monitoring", "SLA",
+        "SLO", "SLI", "error rates", "latency", "throughput", "availability"
+      ],
+      "essential_keywords": ["monitoring", "observability", "metrics", "logs", "alerting"],
+      "category": "Monitoring",
+      "difficulty": "Medium"
+    },
+    "6": {
+      "question": "Explain the concept of microservices architecture and its benefits.",
+      "answer_keywords": [
+        "microservices", "architecture", "distributed systems", "scalability", "independence",
+        "deployment", "technology diversity", "fault isolation", "team autonomy", "API",
+        "service mesh", "Istio", "communication", "data consistency", "eventual consistency",
+        "monolith", "decoupling", "resilience", "performance", "maintainability"
+      ],
+      "essential_keywords": ["microservices", "architecture", "distributed systems", "scalability", "independence"],
+      "category": "Architecture",
+      "difficulty": "Hard"
+    },
+    "7": {
+      "question": "What is cloud infrastructure and how do you choose between AWS, Azure, and GCP?",
+      "answer_keywords": [
+        "cloud infrastructure", "AWS", "Azure", "GCP", "Google Cloud", "Amazon Web Services",
+        "Microsoft Azure", "cloud providers", "services", "pricing", "regions", "availability zones",
+        "compute", "storage", "networking", "security", "compliance", "support", "ecosystem",
+        "market share", "maturity", "integration", "hybrid cloud", "multi-cloud"
+      ],
+      "essential_keywords": ["cloud infrastructure", "AWS", "Azure", "GCP", "cloud providers"],
+      "category": "Cloud Infrastructure",
+      "difficulty": "Medium"
+    },
+    "8": {
+      "question": "Describe the concept of GitOps and its advantages.",
+      "answer_keywords": [
+        "GitOps", "Git operations", "declarative", "version control", "Git", "automation",
+        "continuous deployment", "infrastructure", "application deployment", "ArgoCD",
+        "Flux", "pull-based", "push-based", "reconciliation", "drift detection",
+        "audit trail", "rollback", "collaboration", "security", "compliance"
+      ],
+      "essential_keywords": ["GitOps", "Git operations", "declarative", "version control", "automation"],
+      "category": "GitOps",
+      "difficulty": "Medium"
+    },
+    "9": {
+      "question": "What is the difference between blue-green deployment and canary deployment?",
+      "answer_keywords": [
+        "blue-green deployment", "canary deployment", "deployment strategies", "zero downtime",
+        "risk mitigation", "rollback", "traffic routing", "load balancer", "feature flags",
+        "gradual rollout", "percentage", "monitoring", "metrics", "error rates",
+        "user experience", "production", "staging", "environment", "testing"
+      ],
+      "essential_keywords": ["blue-green deployment", "canary deployment", "deployment strategies", "zero downtime"],
+      "category": "Deployment",
+      "difficulty": "Medium"
+    },
+    "10": {
+      "question": "Explain the concept of serverless computing and its use cases.",
+      "answer_keywords": [
+        "serverless", "serverless computing", "FaaS", "Function as a Service", "AWS Lambda",
+        "Azure Functions", "Google Cloud Functions", "event-driven", "pay-per-use", "scaling",
+        "cold start", "warm start", "stateless", "microservices", "API Gateway",
+        "event sources", "triggers", "cost optimization", "vendor lock-in"
+      ],
+      "essential_keywords": ["serverless", "FaaS", "Function as a Service", "event-driven", "scaling"],
+      "category": "Serverless",
+      "difficulty": "Medium"
+    }
+  },
+  "product_manager": {
+    "1": {
+      "question": "What is product strategy and how do you develop one?",
+      "answer_keywords": [
+        "product strategy", "vision", "mission", "goals", "objectives", "market analysis",
+        "competitive analysis", "SWOT analysis", "target market", "user personas", "value proposition",
+        "differentiation", "positioning", "roadmap", "prioritization", "stakeholder alignment",
+        "business model", "revenue streams", "success metrics", "KPIs"
+      ],
+      "essential_keywords": ["product strategy", "vision", "goals", "market analysis", "roadmap"],
+      "category": "Strategy",
+      "difficulty": "Hard"
+    },
+    "2": {
+      "question": "Explain the product development lifecycle and your role in each phase.",
+      "answer_keywords": [
+        "product development lifecycle", "ideation", "discovery", "design", "development",
+        "testing", "launch", "growth", "maturity", "decline", "product manager role",
+        "requirements", "user research", "prototyping", "MVP", "iteration", "feedback",
+        "stakeholder management", "cross-functional teams", "timeline", "milestones"
+      ],
+      "essential_keywords": ["product development lifecycle", "ideation", "discovery", "launch", "iteration"],
+      "category": "Product Development",
+      "difficulty": "Medium"
+    },
+    "3": {
+      "question": "How do you prioritize features and manage a product backlog?",
+      "answer_keywords": [
+        "feature prioritization", "product backlog", "prioritization frameworks", "MoSCoW",
+        "RICE scoring", "Kano model", "value vs effort", "impact", "urgency", "stakeholder input",
+        "user feedback", "business value", "technical feasibility", "resource constraints",
+        "roadmap", "sprint planning", "agile", "scrum", "kanban"
+      ],
+      "essential_keywords": ["feature prioritization", "product backlog", "prioritization frameworks", "value", "effort"],
+      "category": "Prioritization",
+      "difficulty": "Medium"
+    },
+    "4": {
+      "question": "Describe the role of data and analytics in product management.",
+      "answer_keywords": [
+        "data", "analytics", "metrics", "KPIs", "user behavior", "conversion rates",
+        "retention", "engagement", "A/B testing", "experimentation", "data-driven decisions",
+        "Google Analytics", "Mixpanel", "Amplitude", "funnel analysis", "cohort analysis",
+        "segmentation", "attribution", "product analytics", "business intelligence"
+      ],
+      "essential_keywords": ["data", "analytics", "metrics", "KPIs", "A/B testing"],
+      "category": "Analytics",
+      "difficulty": "Medium"
+    },
+    "5": {
+      "question": "How do you conduct user research and validate product ideas?",
+      "answer_keywords": [
+        "user research", "validation", "user interviews", "surveys", "focus groups",
+        "usability testing", "prototyping", "MVP", "lean startup", "hypothesis testing",
+        "customer discovery", "problem-solution fit", "product-market fit", "feedback",
+        "personas", "user journeys", "pain points", "needs", "wants", "jobs to be done"
+      ],
+      "essential_keywords": ["user research", "validation", "user interviews", "prototyping", "MVP"],
+      "category": "User Research",
+      "difficulty": "Medium"
+    },
+    "6": {
+      "question": "Explain stakeholder management and how you work with different teams.",
+      "answer_keywords": [
+        "stakeholder management", "stakeholders", "engineering", "design", "marketing",
+        "sales", "customer success", "executives", "customers", "users", "communication",
+        "alignment", "expectations", "conflict resolution", "influence", "negotiation",
+        "presentations", "reports", "status updates", "cross-functional collaboration"
+      ],
+      "essential_keywords": ["stakeholder management", "stakeholders", "communication", "alignment", "collaboration"],
+      "category": "Stakeholder Management",
+      "difficulty": "Medium"
+    },
+    "7": {
+      "question": "What is the difference between product requirements and user stories?",
+      "answer_keywords": [
+        "product requirements", "user stories", "PRD", "functional requirements", "non-functional requirements",
+        "acceptance criteria", "epic", "story points", "agile", "scrum", "backlog",
+        "as a user", "I want", "so that", "value", "business requirements", "technical requirements"
+      ],
+      "essential_keywords": ["product requirements", "user stories", "PRD", "acceptance criteria", "agile"],
+      "category": "Requirements",
+      "difficulty": "Easy"
+    },
+    "8": {
+      "question": "How do you measure product success and define success metrics?",
+      "answer_keywords": [
+        "product success", "success metrics", "KPIs", "OKRs", "objectives", "key results",
+        "north star metric", "leading indicators", "lagging indicators", "conversion",
+        "retention", "engagement", "revenue", "growth", "satisfaction", "NPS",
+        "churn rate", "LTV", "CAC", "ROI", "business impact"
+      ],
+      "essential_keywords": ["product success", "success metrics", "KPIs", "OKRs", "north star metric"],
+      "category": "Success Metrics",
+      "difficulty": "Medium"
+    },
+    "9": {
+      "question": "Describe the process of launching a new product or feature.",
+      "answer_keywords": [
+        "product launch", "feature launch", "go-to-market", "GTM", "launch strategy",
+        "timeline", "milestones", "stakeholder communication", "marketing", "sales enablement",
+        "customer success", "support", "documentation", "training", "rollout plan",
+        "beta testing", "soft launch", "hard launch", "post-launch", "monitoring"
+      ],
+      "essential_keywords": ["product launch", "go-to-market", "launch strategy", "timeline", "rollout plan"],
+      "category": "Launch",
+      "difficulty": "Medium"
+    },
+    "10": {
+      "question": "How do you handle competing priorities and make trade-off decisions?",
+      "answer_keywords": [
+        "competing priorities", "trade-offs", "decision making", "prioritization", "constraints",
+        "resources", "time", "budget", "technical debt", "technical feasibility", "business value",
+        "user impact", "risk assessment", "stakeholder input", "data-driven", "framework",
+        "scoring", "weighted criteria", "consensus", "alignment"
+      ],
+      "essential_keywords": ["competing priorities", "trade-offs", "decision making", "prioritization", "constraints"],
+      "category": "Decision Making",
+      "difficulty": "Hard"
+    }
+  },
+  "software_engineer": {
+    "1": {
+      "question": "Explain the principles of object-oriented programming (OOP).",
+      "answer_keywords": [
+        "object-oriented programming", "OOP", "encapsulation", "inheritance", "polymorphism",
+        "abstraction", "classes", "objects", "methods", "properties", "attributes",
+        "instantiation", "constructor", "destructor", "access modifiers", "public", "private",
+        "protected", "static", "instance", "composition", "aggregation"
+      ],
+      "essential_keywords": ["object-oriented programming", "encapsulation", "inheritance", "polymorphism", "abstraction"],
+      "category": "Programming Concepts",
+      "difficulty": "Medium"
+    },
+    "2": {
+      "question": "What is the difference between a stack and a queue?",
+      "answer_keywords": [
+        "stack", "queue", "data structures", "LIFO", "Last In First Out", "FIFO", "First In First Out",
+        "push", "pop", "enqueue", "dequeue", "top", "front", "rear", "back", "operations",
+        "implementation", "array", "linked list", "time complexity", "space complexity",
+        "use cases", "call stack", "breadth-first search", "depth-first search"
+      ],
+      "essential_keywords": ["stack", "queue", "LIFO", "FIFO", "data structures"],
+      "category": "Data Structures",
+      "difficulty": "Easy"
+    },
+    "3": {
+      "question": "Describe the SOLID principles in software design.",
+      "answer_keywords": [
+        "SOLID principles", "Single Responsibility Principle", "Open/Closed Principle",
+        "Liskov Substitution Principle", "Interface Segregation Principle", "Dependency Inversion Principle",
+        "SRP", "OCP", "LSP", "ISP", "DIP", "software design", "clean code", "maintainability",
+        "scalability", "testability", "coupling", "cohesion", "abstraction", "inheritance"
+      ],
+      "essential_keywords": ["SOLID principles", "Single Responsibility", "Open/Closed", "Liskov Substitution", "Interface Segregation"],
+      "category": "Software Design",
+      "difficulty": "Hard"
+    },
+    "4": {
+      "question": "What is the difference between REST and GraphQL APIs?",
+      "answer_keywords": [
+        "REST", "GraphQL", "API", "Application Programming Interface", "HTTP", "endpoints",
+        "resources", "CRUD", "GET", "POST", "PUT", "DELETE", "query language", "schema",
+        "over-fetching", "under-fetching", "single endpoint", "multiple endpoints",
+        "caching", "performance", "flexibility", "type system", "introspection"
+      ],
+      "essential_keywords": ["REST", "GraphQL", "API", "HTTP", "endpoints"],
+      "category": "APIs",
+      "difficulty": "Medium"
+    },
+    "5": {
+      "question": "Explain the concept of database normalization and its benefits.",
+      "answer_keywords": [
+        "database normalization", "normal forms", "1NF", "2NF", "3NF", "BCNF", "4NF", "5NF",
+        "redundancy", "anomalies", "insertion anomaly", "update anomaly", "deletion anomaly",
+        "functional dependencies", "primary key", "foreign key", "composite key", "atomic values",
+        "data integrity", "consistency", "storage efficiency", "query performance"
+      ],
+      "essential_keywords": ["database normalization", "normal forms", "redundancy", "anomalies", "functional dependencies"],
+      "category": "Database Design",
+      "difficulty": "Hard"
+    },
+    "6": {
+      "question": "What is the difference between SQL and NoSQL databases?",
+      "answer_keywords": [
+        "SQL", "NoSQL", "relational database", "non-relational database", "ACID", "BASE",
+        "consistency", "availability", "partition tolerance", "CAP theorem", "schema",
+        "structured data", "unstructured data", "scalability", "horizontal scaling",
+        "vertical scaling", "transactions", "joins", "MongoDB", "Cassandra", "Redis"
+      ],
+      "essential_keywords": ["SQL", "NoSQL", "relational", "non-relational", "ACID", "BASE"],
+      "category": "Database",
+      "difficulty": "Medium"
+    },
+    "7": {
+      "question": "Describe the MVC (Model-View-Controller) architectural pattern.",
+      "answer_keywords": [
+        "MVC", "Model-View-Controller", "architectural pattern", "separation of concerns",
+        "model", "view", "controller", "business logic", "presentation layer", "user interface",
+        "data layer", "interaction", "loose coupling", "maintainability", "testability",
+        "reusability", "web applications", "desktop applications", "mobile applications"
+      ],
+      "essential_keywords": ["MVC", "Model-View-Controller", "architectural pattern", "separation of concerns"],
+      "category": "Architecture",
+      "difficulty": "Medium"
+    },
+    "8": {
+      "question": "What is version control and how does Git work?",
+      "answer_keywords": [
+        "version control", "Git", "repository", "commit", "branch", "merge", "clone",
+        "push", "pull", "remote", "local", "staging area", "working directory", "HEAD",
+        "master", "main", "feature branch", "pull request", "merge request", "conflict",
+        "diff", "log", "blame", "revert", "reset", "cherry-pick"
+      ],
+      "essential_keywords": ["version control", "Git", "repository", "commit", "branch"],
+      "category": "Version Control",
+      "difficulty": "Easy"
+    },
+    "9": {
+      "question": "Explain the concept of microservices architecture.",
+      "answer_keywords": [
+        "microservices", "architecture", "distributed systems", "monolith", "monolithic",
+        "service-oriented", "SOA", "independence", "deployment", "scaling", "technology diversity",
+        "fault isolation", "team autonomy", "API", "communication", "data consistency",
+        "eventual consistency", "service mesh", "Istio", "Kubernetes", "Docker"
+      ],
+      "essential_keywords": ["microservices", "architecture", "distributed systems", "monolith", "independence"],
+      "category": "Architecture",
+      "difficulty": "Hard"
+    },
+    "10": {
+      "question": "What is the difference between synchronous and asynchronous programming?",
+      "answer_keywords": [
+        "synchronous", "asynchronous", "blocking", "non-blocking", "concurrent", "parallel",
+        "threading", "multithreading", "callback", "promise", "async/await", "future",
+        "event loop", "single-threaded", "multi-threaded", "performance", "scalability",
+        "I/O operations", "CPU intensive", "deadlock", "race condition"
+      ],
+      "essential_keywords": ["synchronous", "asynchronous", "blocking", "non-blocking", "concurrent"],
+      "category": "Programming Concepts",
+      "difficulty": "Medium"
+    }
+  },
+  "ui_ux_designer": {
+    "1": {
+      "question": "What is the difference between UI and UX design?",
+      "answer_keywords": [
+        "UI design", "UX design", "user interface", "user experience", "visual design",
+        "interaction design", "usability", "accessibility", "aesthetics", "functionality",
+        "user research", "wireframing", "prototyping", "testing", "information architecture",
+        "user journey", "personas", "usability testing", "design thinking", "human-centered design"
+      ],
+      "essential_keywords": ["UI design", "UX design", "user interface", "user experience", "usability"],
+      "category": "Design Fundamentals",
+      "difficulty": "Easy"
+    },
+    "2": {
+      "question": "Explain the design thinking process and its stages.",
+      "answer_keywords": [
+        "design thinking", "empathize", "define", "ideate", "prototype", "test", "iterative",
+        "human-centered", "problem-solving", "user needs", "pain points", "insights",
+        "brainstorming", "divergent thinking", "convergent thinking", "assumptions", "validation",
+        "feedback", "iteration", "collaboration", "multidisciplinary", "creative process"
+      ],
+      "essential_keywords": ["design thinking", "empathize", "define", "ideate", "prototype", "test"],
+      "category": "Design Process",
+      "difficulty": "Medium"
+    },
+    "3": {
+      "question": "What are the key principles of user interface design?",
+      "answer_keywords": [
+        "UI principles", "consistency", "clarity", "simplicity", "hierarchy", "contrast",
+        "alignment", "proximity", "repetition", "white space", "typography", "color theory",
+        "visual weight", "balance", "rhythm", "emphasis", "focal point", "readability",
+        "scannability", "affordances", "feedback", "error prevention", "recovery"
+      ],
+      "essential_keywords": ["UI principles", "consistency", "clarity", "simplicity", "hierarchy"],
+      "category": "UI Principles",
+      "difficulty": "Medium"
+    },
+    "4": {
+      "question": "Describe the process of conducting user research.",
+      "answer_keywords": [
+        "user research", "research methods", "interviews", "surveys", "observation", "focus groups",
+        "usability testing", "A/B testing", "card sorting", "tree testing", "diary studies",
+        "ethnographic research", "contextual inquiry", "participant recruitment", "research questions",
+        "hypotheses", "data collection", "analysis", "synthesis", "insights", "personas"
+      ],
+      "essential_keywords": ["user research", "interviews", "surveys", "usability testing", "personas"],
+      "category": "User Research",
+      "difficulty": "Medium"
+    },
+    "5": {
+      "question": "What is information architecture and how do you design it?",
+      "answer_keywords": [
+        "information architecture", "IA", "content organization", "navigation", "site structure",
+        "taxonomy", "categorization", "labeling", "search", "findability", "usability",
+        "user mental models", "content strategy", "wireframes", "sitemap", "user flows",
+        "card sorting", "tree testing", "content audit", "content inventory"
+      ],
+      "essential_keywords": ["information architecture", "content organization", "navigation", "taxonomy", "findability"],
+      "category": "Information Architecture",
+      "difficulty": "Medium"
+    },
+    "6": {
+      "question": "Explain the concept of responsive design and mobile-first approach.",
+      "answer_keywords": [
+        "responsive design", "mobile-first", "breakpoints", "fluid layouts", "flexible grids",
+        "media queries", "viewport", "touch targets", "gestures", "performance", "loading times",
+        "progressive enhancement", "graceful degradation", "cross-device", "consistency",
+        "accessibility", "content prioritization", "navigation patterns", "thumb-friendly"
+      ],
+      "essential_keywords": ["responsive design", "mobile-first", "breakpoints", "fluid layouts", "media queries"],
+      "category": "Responsive Design",
+      "difficulty": "Medium"
+    },
+    "7": {
+      "question": "What is accessibility in design and how do you ensure it?",
+      "answer_keywords": [
+        "accessibility", "a11y", "WCAG", "Web Content Accessibility Guidelines", "screen readers",
+        "keyboard navigation", "color contrast", "alt text", "ARIA", "semantic HTML",
+        "focus management", "error messages", "inclusive design", "universal design",
+        "assistive technologies", "disabilities", "visual impairments", "motor impairments",
+        "cognitive impairments", "auditory impairments"
+      ],
+      "essential_keywords": ["accessibility", "WCAG", "screen readers", "keyboard navigation", "inclusive design"],
+      "category": "Accessibility",
+      "difficulty": "Medium"
+    },
+    "8": {
+      "question": "Describe the prototyping process and different types of prototypes.",
+      "answer_keywords": [
+        "prototyping", "low-fidelity", "high-fidelity", "paper prototypes", "digital prototypes",
+        "interactive prototypes", "static prototypes", "clickable prototypes", "wireframes",
+        "mockups", "user flows", "interaction design", "feedback", "iteration", "validation",
+        "stakeholder buy-in", "development handoff", "tools", "Figma", "Sketch", "InVision"
+      ],
+      "essential_keywords": ["prototyping", "low-fidelity", "high-fidelity", "wireframes", "interactive"],
+      "category": "Prototyping",
+      "difficulty": "Easy"
+    },
+    "9": {
+      "question": "What is design systems and how do you create one?",
+      "answer_keywords": [
+        "design systems", "component library", "design tokens", "style guide", "pattern library",
+        "consistency", "scalability", "maintainability", "brand guidelines", "typography",
+        "color palette", "spacing", "icons", "buttons", "forms", "navigation", "cards",
+        "documentation", "governance", "version control", "collaboration", "adoption"
+      ],
+      "essential_keywords": ["design systems", "component library", "design tokens", "consistency", "scalability"],
+      "category": "Design Systems",
+      "difficulty": "Hard"
+    },
+    "10": {
+      "question": "How do you measure and improve user experience?",
+      "answer_keywords": [
+        "UX metrics", "user experience measurement", "usability testing", "task success rate",
+        "time on task", "error rate", "satisfaction", "NPS", "Net Promoter Score", "SUS",
+        "System Usability Scale", "heuristic evaluation", "expert review", "analytics",
+        "conversion rates", "bounce rate", "engagement", "retention", "A/B testing",
+        "multivariate testing", "heatmaps", "click tracking", "user feedback"
+      ],
+      "essential_keywords": ["UX metrics", "usability testing", "satisfaction", "NPS", "analytics"],
+      "category": "UX Measurement",
+      "difficulty": "Medium"
+    }
+  },
+  "web_developer": {
+    "1": {
+      "question": "What is the difference between frontend and backend development?",
+      "answer_keywords": [
+        "frontend", "backend", "client-side", "server-side", "user interface", "user experience",
+        "HTML", "CSS", "JavaScript", "React", "Vue", "Angular", "Node.js", "Python", "Java",
+        "database", "API", "server", "browser", "rendering", "performance", "security",
+        "full-stack", "separation of concerns", "architecture"
+      ],
+      "essential_keywords": ["frontend", "backend", "client-side", "server-side", "user interface"],
+      "category": "Web Development",
+      "difficulty": "Easy"
+    },
+    "2": {
+      "question": "Explain the DOM and how JavaScript interacts with it.",
+      "answer_keywords": [
+        "DOM", "Document Object Model", "tree structure", "nodes", "elements", "attributes",
+        "JavaScript", "manipulation", "querySelector", "getElementById", "addEventListener",
+        "event handling", "dynamic content", "rendering", "browser", "parsing", "HTML",
+        "CSS", "performance", "reflow", "repaint", "virtual DOM"
+      ],
+      "essential_keywords": ["DOM", "Document Object Model", "JavaScript", "manipulation", "elements"],
+      "category": "Frontend",
+      "difficulty": "Medium"
+    },
+    "3": {
+      "question": "What is responsive web design and how do you implement it?",
+      "answer_keywords": [
+        "responsive web design", "mobile-first", "breakpoints", "media queries", "flexible layouts",
+        "grid systems", "CSS Grid", "Flexbox", "viewport", "meta tag", "fluid typography",
+        "relative units", "em", "rem", "percentage", "max-width", "min-width", "device testing",
+        "cross-browser compatibility", "progressive enhancement"
+      ],
+      "essential_keywords": ["responsive web design", "mobile-first", "breakpoints", "media queries", "flexible layouts"],
+      "category": "Frontend",
+      "difficulty": "Medium"
+    },
+    "4": {
+      "question": "Describe the HTTP protocol and common status codes.",
+      "answer_keywords": [
+        "HTTP", "HyperText Transfer Protocol", "HTTPS", "request", "response", "methods",
+        "GET", "POST", "PUT", "DELETE", "PATCH", "status codes", "200", "201", "400", "401",
+        "403", "404", "500", "headers", "body", "cookies", "sessions", "stateless",
+        "REST", "API", "client-server", "TCP", "IP"
+      ],
+      "essential_keywords": ["HTTP", "request", "response", "status codes", "methods"],
+      "category": "Web Protocols",
+      "difficulty": "Medium"
+    },
+    "5": {
+      "question": "What is the difference between SQL and NoSQL databases?",
+      "answer_keywords": [
+        "SQL", "NoSQL", "relational database", "non-relational database", "ACID", "BASE",
+        "consistency", "availability", "partition tolerance", "CAP theorem", "schema",
+        "structured data", "unstructured data", "scalability", "horizontal scaling",
+        "vertical scaling", "transactions", "joins", "MongoDB", "Cassandra", "Redis",
+        "MySQL", "PostgreSQL", "Oracle", "SQLite"
+      ],
+      "essential_keywords": ["SQL", "NoSQL", "relational", "non-relational", "ACID", "BASE"],
+      "category": "Database",
+      "difficulty": "Medium"
+    },
+    "6": {
+      "question": "Explain the concept of RESTful APIs and how to design them.",
+      "answer_keywords": [
+        "REST", "RESTful", "API", "Application Programming Interface", "HTTP methods",
+        "resources", "endpoints", "URLs", "stateless", "cacheable", "uniform interface",
+        "client-server", "layered system", "JSON", "XML", "status codes", "headers",
+        "authentication", "authorization", "rate limiting", "versioning", "documentation"
+      ],
+      "essential_keywords": ["REST", "RESTful", "API", "HTTP methods", "resources"],
+      "category": "APIs",
+      "difficulty": "Medium"
+    }
+  }
+}
